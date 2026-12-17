@@ -1,0 +1,292 @@
+{
+  "frame": {
+    "width": 1440,
+    "height": 900
+  },
+  "themes": [
+    "Light",
+    "Dark"
+  ],
+  "commonNavigation": [
+    {
+      "x": 18,
+      "y": 208,
+      "w": 184,
+      "h": 42,
+      "target": "S02",
+      "name": "Сводка"
+    },
+    {
+      "x": 18,
+      "y": 260,
+      "w": 184,
+      "h": 42,
+      "target": "S03",
+      "name": "Заявки"
+    },
+    {
+      "x": 18,
+      "y": 312,
+      "w": 184,
+      "h": 42,
+      "target": "S04",
+      "name": "Оборудование"
+    },
+    {
+      "x": 18,
+      "y": 364,
+      "w": 184,
+      "h": 42,
+      "target": "S06",
+      "name": "Наряды"
+    },
+    {
+      "x": 18,
+      "y": 416,
+      "w": 184,
+      "h": 42,
+      "target": "S08",
+      "name": "Плановое ТО"
+    },
+    {
+      "x": 18,
+      "y": 468,
+      "w": 184,
+      "h": 42,
+      "target": "S09",
+      "name": "Настройки"
+    },
+    {
+      "x": 237,
+      "y": 15,
+      "w": 850,
+      "h": 38,
+      "target": "S02",
+      "name": "Эксплуатация кампуса"
+    },
+    {
+      "x": 1122,
+      "y": 21,
+      "w": 92,
+      "h": 24,
+      "target": "S09",
+      "name": "Демо-смена"
+    }
+  ],
+  "themeSwitch": {
+    "x": 1327,
+    "y": 15,
+    "w": 46,
+    "h": 38,
+    "target": "same-screen-other-theme"
+  },
+  "screens": [
+    {
+      "id": "S01",
+      "slug": "Register",
+      "title": "Доступ к смене",
+      "path": "design/export/screens/S01_Register_{theme}.svg",
+      "actions": [
+        {
+          "x": 860,
+          "y": 596,
+          "w": 464,
+          "h": 42,
+          "target": "S02",
+          "name": "Создать профиль",
+          "action": "NODE"
+        },
+        {
+          "x": 860,
+          "y": 650,
+          "w": 464,
+          "h": 42,
+          "target": "S02",
+          "name": "Войти в демо",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "slug": "Dashboard",
+      "title": "Сводка смены",
+      "path": "design/export/screens/S02_Dashboard_{theme}.svg",
+      "actions": [
+        {
+          "x": 271,
+          "y": 721,
+          "w": 190,
+          "h": 42,
+          "target": "S03",
+          "name": "Открыть заявки",
+          "action": "NODE"
+        },
+        {
+          "x": 1006,
+          "y": 721,
+          "w": 228,
+          "h": 42,
+          "target": "S08",
+          "name": "Смотреть план ТО",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "slug": "Requests",
+      "title": "Заявки",
+      "path": "design/export/screens/S03_Requests_{theme}.svg",
+      "actions": [
+        {
+          "x": 270,
+          "y": 737,
+          "w": 226,
+          "h": 42,
+          "target": "S05",
+          "name": "Открыть ВУ-12",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "slug": "AssetRegistry",
+      "title": "Реестр оборудования",
+      "path": "design/export/screens/S04_AssetRegistry_{theme}.svg",
+      "actions": [
+        {
+          "x": 270,
+          "y": 737,
+          "w": 226,
+          "h": 42,
+          "target": "S05",
+          "name": "Паспорт ВУ-12",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "slug": "AssetDetail",
+      "title": "Вентустановка ВУ-12",
+      "path": "design/export/screens/S05_AssetDetail_{theme}.svg",
+      "actions": [
+        {
+          "x": 984,
+          "y": 412,
+          "w": 230,
+          "h": 42,
+          "target": "S07",
+          "name": "Открыть наряд № 117",
+          "action": "NODE"
+        },
+        {
+          "x": 984,
+          "y": 475,
+          "w": 230,
+          "h": 42,
+          "target": "S06",
+          "name": "Ко всем нарядам",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "slug": "WorkOrders",
+      "title": "Наряды",
+      "path": "design/export/screens/S06_WorkOrders_{theme}.svg",
+      "actions": [
+        {
+          "x": 270,
+          "y": 737,
+          "w": 226,
+          "h": 42,
+          "target": "S07",
+          "name": "Открыть наряд № 117",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "slug": "WorkOrderDetail",
+      "title": "Наряд № 117",
+      "path": "design/export/screens/S07_WorkOrderDetail_{theme}.svg",
+      "actions": [
+        {
+          "x": 269,
+          "y": 721,
+          "w": 220,
+          "h": 42,
+          "target": "S06",
+          "name": "Назад к нарядам",
+          "action": "NODE"
+        },
+        {
+          "x": 1024,
+          "y": 447,
+          "w": 214,
+          "h": 42,
+          "target": "S05",
+          "name": "Паспорт ВУ-12",
+          "action": "NODE"
+        },
+        {
+          "x": 1024,
+          "y": 652,
+          "w": 214,
+          "h": 42,
+          "target": "S08",
+          "name": "Открыть план ТО",
+          "action": "NODE"
+        },
+        {
+          "x": 1251,
+          "y": 652,
+          "w": 136,
+          "h": 42,
+          "target": "S07",
+          "name": "Закрыть наряд",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "slug": "Planner",
+      "title": "Плановое ТО",
+      "path": "design/export/screens/S08_Planner_{theme}.svg",
+      "actions": [
+        {
+          "x": 272,
+          "y": 694,
+          "w": 210,
+          "h": 42,
+          "target": "S07",
+          "name": "Открыть наряд № 117",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "slug": "Preferences",
+      "title": "Настройки",
+      "path": "design/export/screens/S09_Preferences_{theme}.svg",
+      "actions": [
+        {
+          "x": 274,
+          "y": 672,
+          "w": 221,
+          "h": 42,
+          "target": "S02",
+          "name": "Вернуться в сводку",
+          "action": "NODE"
+        }
+      ]
+    }
+  ]
+}
