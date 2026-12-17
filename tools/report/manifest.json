@@ -1,0 +1,240 @@
+{
+  "docs": [
+    [
+      "docs/00-full-report.md",
+      "Контур ТО · проект интерфейса системы ТОиР"
+    ],
+    [
+      "docs/01-tech-spec.md",
+      "01 · Техническое задание"
+    ],
+    [
+      "docs/02-research.md",
+      "02 · Аналитическое исследование"
+    ],
+    [
+      "docs/03-user-scenarios.md",
+      "03 · Пользовательские сценарии"
+    ],
+    [
+      "docs/04-ia-userflow.md",
+      "04 · Архитектура и User Flow"
+    ],
+    [
+      "docs/05-prototyping.md",
+      "05 · Прототипирование"
+    ],
+    [
+      "docs/06-style-moodboard.md",
+      "06 · Стилистика и UI-kit"
+    ],
+    [
+      "docs/07-screens.md",
+      "07 · Девять итоговых экранов"
+    ],
+    [
+      "docs/08-motion.md",
+      "08 · Анимация"
+    ],
+    [
+      "docs/09-handoff.md",
+      "09 · Передача разработчикам"
+    ],
+    [
+      "docs/10-report-and-delivery.md",
+      "10 · Сдача и проверка"
+    ]
+  ],
+  "mood": [
+    [
+      "design/export/ui-kits/Moodboard.svg",
+      "Стилистическое направление"
+    ]
+  ],
+  "kits": [
+    [
+      "design/export/ui-kits/UI_Kit_Light.svg",
+      "UI-kit · Light"
+    ],
+    [
+      "design/export/ui-kits/UI_Kit_Dark.svg",
+      "UI-kit · Dark"
+    ]
+  ],
+  "wire": [
+    [
+      "design/export/prototypes/WF_S01_Register_LoFi.svg",
+      "S01 · Регистрация · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S02_Dashboard_LoFi.svg",
+      "S02 · Главная · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S03_Requests_LoFi.svg",
+      "S03 · Заявки · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S04_AssetRegistry_LoFi.svg",
+      "S04 · Реестр оборудования · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S05_AssetDetail_LoFi.svg",
+      "S05 · Карточка оборудования · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S06_WorkOrders_LoFi.svg",
+      "S06 · Наряды · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S07_WorkOrderDetail_LoFi.svg",
+      "S07 · Карточка наряда · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S08_Planner_LoFi.svg",
+      "S08 · Плановое ТО · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S09_Preferences_LoFi.svg",
+      "S09 · Настройки · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S01_Register_HiFi.svg",
+      "S01 · Регистрация · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S02_Dashboard_HiFi.svg",
+      "S02 · Главная · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S03_Requests_HiFi.svg",
+      "S03 · Заявки · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S04_AssetRegistry_HiFi.svg",
+      "S04 · Реестр оборудования · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S05_AssetDetail_HiFi.svg",
+      "S05 · Карточка оборудования · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S06_WorkOrders_HiFi.svg",
+      "S06 · Наряды · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S07_WorkOrderDetail_HiFi.svg",
+      "S07 · Карточка наряда · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S08_Planner_HiFi.svg",
+      "S08 · Плановое ТО · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S09_Preferences_HiFi.svg",
+      "S09 · Настройки · HiFi"
+    ]
+  ],
+  "diagrams": [
+    [
+      "design/diagrams/UML_Use_Case.svg",
+      "UML Use Case"
+    ],
+    [
+      "design/diagrams/User_Flow_Map_A4.svg",
+      "Карта системы"
+    ],
+    [
+      "design/diagrams/UF01_Login.svg",
+      "Демо-вход"
+    ],
+    [
+      "design/diagrams/UF02_Triage.svg",
+      "Разбор заявки №042"
+    ],
+    [
+      "design/diagrams/UF03_Asset.svg",
+      "История оборудования"
+    ],
+    [
+      "design/diagrams/UF04_Close.svg",
+      "Демо-закрытие наряда"
+    ]
+  ],
+  "light": [
+    [
+      "design/export/screens/S01_Register_Light.svg",
+      "S01 · Регистрация"
+    ],
+    [
+      "design/export/screens/S02_Dashboard_Light.svg",
+      "S02 · Главная"
+    ],
+    [
+      "design/export/screens/S03_Requests_Light.svg",
+      "S03 · Заявки"
+    ],
+    [
+      "design/export/screens/S04_AssetRegistry_Light.svg",
+      "S04 · Реестр оборудования"
+    ],
+    [
+      "design/export/screens/S05_AssetDetail_Light.svg",
+      "S05 · Карточка оборудования"
+    ],
+    [
+      "design/export/screens/S06_WorkOrders_Light.svg",
+      "S06 · Наряды"
+    ],
+    [
+      "design/export/screens/S07_WorkOrderDetail_Light.svg",
+      "S07 · Карточка наряда"
+    ],
+    [
+      "design/export/screens/S08_Planner_Light.svg",
+      "S08 · Плановое ТО"
+    ],
+    [
+      "design/export/screens/S09_Preferences_Light.svg",
+      "S09 · Настройки"
+    ]
+  ],
+  "dark": [
+    [
+      "design/export/screens/S01_Register_Dark.svg",
+      "S01 · Регистрация"
+    ],
+    [
+      "design/export/screens/S02_Dashboard_Dark.svg",
+      "S02 · Главная"
+    ],
+    [
+      "design/export/screens/S03_Requests_Dark.svg",
+      "S03 · Заявки"
+    ],
+    [
+      "design/export/screens/S04_AssetRegistry_Dark.svg",
+      "S04 · Реестр оборудования"
+    ],
+    [
+      "design/export/screens/S05_AssetDetail_Dark.svg",
+      "S05 · Карточка оборудования"
+    ],
+    [
+      "design/export/screens/S06_WorkOrders_Dark.svg",
+      "S06 · Наряды"
+    ],
+    [
+      "design/export/screens/S07_WorkOrderDetail_Dark.svg",
+      "S07 · Карточка наряда"
+    ],
+    [
+      "design/export/screens/S08_Planner_Dark.svg",
+      "S08 · Плановое ТО"
+    ],
+    [
+      "design/export/screens/S09_Preferences_Dark.svg",
+      "S09 · Настройки"
+    ]
+  ]
+}
