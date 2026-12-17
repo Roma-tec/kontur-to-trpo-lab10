@@ -165,6 +165,7 @@ def front(title,subtitle,private=False):
     for i in range(4):c.rect(48+i*26,h-580-i*20,390-i*20,170+i*25,stroke=1,fill=0)
     c.setFillColor(COL('#FFFFFF'));c.setFont('Book',13)
     if private:c.drawString(49,120,private)
+    else:c.drawString(49,120,"ФИО _______________________   Группа __________")
     c.drawString(49,90,'Вариант 6 · управление ТОиР')
     c.showPage();c.save()
     return fitz.open('pdf',b.getvalue())
