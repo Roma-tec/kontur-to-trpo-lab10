@@ -1,0 +1,6 @@
+__pycache__/
+*.bundle
+*.zip
+.render-cache/
+tools/report/build/
+build_foundation.py
